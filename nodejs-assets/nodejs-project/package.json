@@ -1,0 +1,9 @@
+{
+  "name": "lgtv-remote-nodejs",
+  "version": "1.0.0",
+  "description": "Node.js backend for LG TV Remote",
+  "main": "main.js",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
